@@ -123,7 +123,7 @@ def C(p,l):
   R.append((z,tuple(h),tuple(c)))
  R.sort(key=lambda z:-len(z[2]));V=R[0][0];Z[0]=0
  try:
-  for z in range(1,13):
+  for z in range(1,16):
    A=-F;S=-F;W=None
    for z0,h,c in R:
     V0=-r(m(b,h,c,s),-s,-F,-A,z-1,1,0 if c else n+1)
